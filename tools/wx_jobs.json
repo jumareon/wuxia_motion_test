@@ -1,0 +1,38 @@
+{
+ "style": "full body, single character, character design reference, traditional media, ink (medium), sumi-e ink wash painting, expressive bold black brush strokes, dry brush texture, splashed ink accents on robe hem, light grey ink washes, mostly monochrome with crimson accents, plain white paper background, simple background, no scenery, feet visible, ancient china, wuxia, jianghu, martial artist, masterpiece, best quality, very aesthetic, highly detailed",
+ "neg": "text, letters, watermark, signature, logo, border, frame, multiple views, comic panels, lowres, blurry, bad anatomy, bad hands, extra fingers, extra arms, extra legs, deformed, mutated, modern, 3d, photo, chibi, cute, japanese clothes, katana, cropped, out of frame, scenery, multiple people, ink splatter, shadow, crossed arms, holding sword with both hands",
+ "jobs": {
+  "wx": {
+   "size": "P",
+   "seed": 801,
+   "prompt": "1boy, solo, young wuxia swordsman, from side, profile, facing right, full body, standing upright, arms hanging slightly away from body, right hand holding a straight jian sword pointing down, white hanfu robe with wide long sleeves, black sash belt, red headband with long ribbons, long black hair in high ponytail, black cloth boots, legs slightly apart, calm expression"
+  },
+  "wx2": {
+   "size": "P",
+   "seed": 811,
+   "prompt": "1boy, solo, lone wandering swordsman, from side, profile, facing right, full body, standing upright in a ready stance, arms slightly away from body, right hand holding a long straight jian sword pointing down and back, left hand in sword-finger gesture at chest, layered white and pale grey hanfu robe with very wide flowing sleeves, long robe tails fluttering in wind, black sash belt with long trailing ends, bamboo rain hat (douli) with thin black veil hanging on his back, long black hair tied high with long red ribbon streaming in wind, black cloth boots, sharp cold eyes, aloof expression"
+  },
+  "wx_down": {
+   "size": "P",
+   "seed": 821,
+   "refs": [
+    {
+     "n": "wx_hero",
+     "s": 0.7
+    }
+   ],
+   "prompt": "from front, facing viewer, front view, looking at viewer, 1boy, solo, lone wandering swordsman, full body, standing upright, arms slightly away from body, right hand holding a long straight jian sword pointing down, layered white and pale grey hanfu robe with very wide flowing sleeves, robe hem with splashed black ink, black sash belt, conical bamboo rain hat with hanging fringe, long black hair, long red ribbon, black cloth boots, legs slightly apart, left hand in sword-finger gesture at chest, calm cold expression"
+  },
+  "wx_up": {
+   "size": "P",
+   "seed": 822,
+   "refs": [
+    {
+     "n": "wx_hero",
+     "s": 0.7
+    }
+   ],
+   "prompt": "from behind, back view, facing away from viewer, back of head, 1boy, solo, lone wandering swordsman, full body, standing upright, arms slightly away from body, right hand holding a long straight jian sword pointing down, layered white and pale grey hanfu robe with very wide flowing sleeves, robe hem with splashed black ink, black sash belt, conical bamboo rain hat with hanging fringe, long black hair, long red ribbon, black cloth boots, legs slightly apart, hair ribbon trailing down his back"
+  }
+ }
+}

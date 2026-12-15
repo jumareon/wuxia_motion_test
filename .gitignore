@@ -1,0 +1,6 @@
+.godot/
+*.tmp
+__pycache__/
+cand/
+logs/
+nai_login.py
